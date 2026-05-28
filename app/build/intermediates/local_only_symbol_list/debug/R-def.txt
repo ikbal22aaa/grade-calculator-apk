@@ -1,0 +1,12 @@
+R_DEF: Internal format may change without notice
+local
+id btnCalculate
+id modulesContainer
+id txtResult
+layout activity_main
+string app_name
+string average_result
+string calculate_btn
+string exam_hint
+string td_hint
+string tp_hint

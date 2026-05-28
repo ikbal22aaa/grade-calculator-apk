@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calculateur Moyenne</string>
+    <string name="average_result">Moyenne Générale: --</string>
+    <string name="calculate_btn">Calculer la moyenne</string>
+    <string name="exam_hint">Note Examen</string>
+    <string name="td_hint">Note TD</string>
+    <string name="tp_hint">Note TP</string>
+</resources>

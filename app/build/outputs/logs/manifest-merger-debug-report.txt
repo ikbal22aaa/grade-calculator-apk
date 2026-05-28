@@ -1,0 +1,282 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\Ikbal Salah Eddine N\Desktop\Apk 2\app\src\main\AndroidManifest.xml:2:1-19:12
+INJECTED from C:\Users\Ikbal Salah Eddine N\Desktop\Apk 2\app\src\main\AndroidManifest.xml:2:1-19:12
+INJECTED from C:\Users\Ikbal Salah Eddine N\Desktop\Apk 2\app\src\main\AndroidManifest.xml:2:1-19:12
+INJECTED from C:\Users\Ikbal Salah Eddine N\Desktop\Apk 2\app\src\main\AndroidManifest.xml:2:1-19:12
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\f0dba299f187a0d9160eb7fc4ea7dba7\transformed\material-1.11.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\648973f8c09d2bcaab60ceb71fdf5792\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0a97635559bfb4e74c445d701e994c26\transformed\jetified-appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\3fa222f18567b201f5b166e230db839c\transformed\appcompat-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\9ee4211bafae4b3ef8126b8120f4793d\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\242becf1c23e1a8f0673762a240c468b\transformed\fragment-1.3.6\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\d408b84c4feea1296d329e0103469341\transformed\jetified-activity-1.8.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\d24063d0c6977ec86a433e83d1c3797e\transformed\jetified-emoji2-views-helper-1.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\1272d5949d6479cdf6535932c07c25ec\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\2f3ddcf76e61f9064b26394626ed106a\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\cb023148990f244173b10f189b8459a5\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\096db434cea1ce9c22f2d25b8f9acb53\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\7c0ce20168eef5c08cf5636815a5cbfa\transformed\transition-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\47b3b517b7ec4b201f28a0df2a1d106d\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\05f9c3055568659f477dd85a521c8250\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\bd97391ac4b0c168cdc31eea3e853cc9\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0954f531a418b46cefc9aa6f7524440c\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\3a521f26567b927e8b7ef70bea0815c1\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\46ee155ec0bc4dfaffb3e0369c014bee\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\7270fc18bc32a80b70e7ade072071744\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\dcac73aab3142741643914acfcc9c3e7\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\d148c2347e8bba83cdc6fea8b751394e\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\07ac293c7bb8fd69bf9152efeff9851f\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\a29d5ed0362b86f8ebc61def007b9fc0\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.9.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\fc94ff5b8bfcd23dc7a87ce27d120348\transformed\jetified-core-ktx-1.9.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\483210e7d1e0ca9962129dafe97154b9\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\75e6241e2292547980708dc3b5fdfb60\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\1c70f85dd912cdc71ddf4fb98933abab\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.9.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\c2fde7f1cba9d6e4038b00a8e4570ef9\transformed\core-1.9.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\bd802dec534999c6f1a92e639186ad99\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\e761a146cb504bd618b271c4076a24d9\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\a004b1e251e6fe1380cc3e6ff7cebd05\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0aba81fd8707a97aa585a527ecf53ce7\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\7d19370214ef3ff4bfb9d6b09b892eb4\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\96c452244b11e6e56a56e820dfd449b8\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\4ffe61dbb28a102f357161995a17dfdf\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\f3e4a6fc6ffb618b11648dc49a2f1f61\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\5ee2766d597f3dff437d2ccc10498eaf\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\d62b430adb8bae11431bd09dc7415e11\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\e44dc8fc59ca95dba913a19d7f3cec9f\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0014e4ce0547b4428da8c0aca478cac8\transformed\jetified-annotation-experimental-1.3.0\AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from C:\Users\Ikbal Salah Eddine N\Desktop\Apk 2\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\Ikbal Salah Eddine N\Desktop\Apk 2\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\Ikbal Salah Eddine N\Desktop\Apk 2\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\Ikbal Salah Eddine N\Desktop\Apk 2\app\src\main\AndroidManifest.xml:2:11-69
+application
+ADDED from C:\Users\Ikbal Salah Eddine N\Desktop\Apk 2\app\src\main\AndroidManifest.xml:4:5-17:19
+INJECTED from C:\Users\Ikbal Salah Eddine N\Desktop\Apk 2\app\src\main\AndroidManifest.xml:4:5-17:19
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\f0dba299f187a0d9160eb7fc4ea7dba7\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\f0dba299f187a0d9160eb7fc4ea7dba7\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\648973f8c09d2bcaab60ceb71fdf5792\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\648973f8c09d2bcaab60ceb71fdf5792\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\1272d5949d6479cdf6535932c07c25ec\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\1272d5949d6479cdf6535932c07c25ec\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\46ee155ec0bc4dfaffb3e0369c014bee\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\46ee155ec0bc4dfaffb3e0369c014bee\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.9.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\c2fde7f1cba9d6e4038b00a8e4570ef9\transformed\core-1.9.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.9.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\c2fde7f1cba9d6e4038b00a8e4570ef9\transformed\core-1.9.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\a004b1e251e6fe1380cc3e6ff7cebd05\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\a004b1e251e6fe1380cc3e6ff7cebd05\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0aba81fd8707a97aa585a527ecf53ce7\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0aba81fd8707a97aa585a527ecf53ce7\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\7d19370214ef3ff4bfb9d6b09b892eb4\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\7d19370214ef3ff4bfb9d6b09b892eb4\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\Ikbal Salah Eddine N\Desktop\Apk 2\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.9.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\c2fde7f1cba9d6e4038b00a8e4570ef9\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\Ikbal Salah Eddine N\Desktop\Apk 2\app\src\main\AndroidManifest.xml:7:9-35
+	android:label
+		ADDED from C:\Users\Ikbal Salah Eddine N\Desktop\Apk 2\app\src\main\AndroidManifest.xml:6:9-41
+	android:allowBackup
+		ADDED from C:\Users\Ikbal Salah Eddine N\Desktop\Apk 2\app\src\main\AndroidManifest.xml:5:9-35
+	android:theme
+		ADDED from C:\Users\Ikbal Salah Eddine N\Desktop\Apk 2\app\src\main\AndroidManifest.xml:8:9-67
+activity#com.example.moyenne.MainActivity
+ADDED from C:\Users\Ikbal Salah Eddine N\Desktop\Apk 2\app\src\main\AndroidManifest.xml:9:9-16:20
+	android:exported
+		ADDED from C:\Users\Ikbal Salah Eddine N\Desktop\Apk 2\app\src\main\AndroidManifest.xml:11:13-36
+	android:name
+		ADDED from C:\Users\Ikbal Salah Eddine N\Desktop\Apk 2\app\src\main\AndroidManifest.xml:10:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\Ikbal Salah Eddine N\Desktop\Apk 2\app\src\main\AndroidManifest.xml:12:13-15:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\Ikbal Salah Eddine N\Desktop\Apk 2\app\src\main\AndroidManifest.xml:13:17-69
+	android:name
+		ADDED from C:\Users\Ikbal Salah Eddine N\Desktop\Apk 2\app\src\main\AndroidManifest.xml:13:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\Ikbal Salah Eddine N\Desktop\Apk 2\app\src\main\AndroidManifest.xml:14:17-77
+	android:name
+		ADDED from C:\Users\Ikbal Salah Eddine N\Desktop\Apk 2\app\src\main\AndroidManifest.xml:14:27-74
+uses-sdk
+INJECTED from C:\Users\Ikbal Salah Eddine N\Desktop\Apk 2\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\Ikbal Salah Eddine N\Desktop\Apk 2\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\Ikbal Salah Eddine N\Desktop\Apk 2\app\src\main\AndroidManifest.xml
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\f0dba299f187a0d9160eb7fc4ea7dba7\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\f0dba299f187a0d9160eb7fc4ea7dba7\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\648973f8c09d2bcaab60ceb71fdf5792\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\648973f8c09d2bcaab60ceb71fdf5792\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0a97635559bfb4e74c445d701e994c26\transformed\jetified-appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0a97635559bfb4e74c445d701e994c26\transformed\jetified-appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\3fa222f18567b201f5b166e230db839c\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\3fa222f18567b201f5b166e230db839c\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\9ee4211bafae4b3ef8126b8120f4793d\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\9ee4211bafae4b3ef8126b8120f4793d\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\242becf1c23e1a8f0673762a240c468b\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\242becf1c23e1a8f0673762a240c468b\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\d408b84c4feea1296d329e0103469341\transformed\jetified-activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\d408b84c4feea1296d329e0103469341\transformed\jetified-activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\d24063d0c6977ec86a433e83d1c3797e\transformed\jetified-emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\d24063d0c6977ec86a433e83d1c3797e\transformed\jetified-emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\1272d5949d6479cdf6535932c07c25ec\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\1272d5949d6479cdf6535932c07c25ec\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\2f3ddcf76e61f9064b26394626ed106a\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\2f3ddcf76e61f9064b26394626ed106a\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\cb023148990f244173b10f189b8459a5\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\cb023148990f244173b10f189b8459a5\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\096db434cea1ce9c22f2d25b8f9acb53\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\096db434cea1ce9c22f2d25b8f9acb53\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\7c0ce20168eef5c08cf5636815a5cbfa\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\7c0ce20168eef5c08cf5636815a5cbfa\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\47b3b517b7ec4b201f28a0df2a1d106d\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\47b3b517b7ec4b201f28a0df2a1d106d\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\05f9c3055568659f477dd85a521c8250\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\05f9c3055568659f477dd85a521c8250\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\bd97391ac4b0c168cdc31eea3e853cc9\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\bd97391ac4b0c168cdc31eea3e853cc9\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0954f531a418b46cefc9aa6f7524440c\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0954f531a418b46cefc9aa6f7524440c\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\3a521f26567b927e8b7ef70bea0815c1\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\3a521f26567b927e8b7ef70bea0815c1\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\46ee155ec0bc4dfaffb3e0369c014bee\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\46ee155ec0bc4dfaffb3e0369c014bee\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\7270fc18bc32a80b70e7ade072071744\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\7270fc18bc32a80b70e7ade072071744\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\dcac73aab3142741643914acfcc9c3e7\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\dcac73aab3142741643914acfcc9c3e7\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\d148c2347e8bba83cdc6fea8b751394e\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\d148c2347e8bba83cdc6fea8b751394e\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\07ac293c7bb8fd69bf9152efeff9851f\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\07ac293c7bb8fd69bf9152efeff9851f\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\a29d5ed0362b86f8ebc61def007b9fc0\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\a29d5ed0362b86f8ebc61def007b9fc0\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.9.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\fc94ff5b8bfcd23dc7a87ce27d120348\transformed\jetified-core-ktx-1.9.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.9.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\fc94ff5b8bfcd23dc7a87ce27d120348\transformed\jetified-core-ktx-1.9.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\483210e7d1e0ca9962129dafe97154b9\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\483210e7d1e0ca9962129dafe97154b9\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\75e6241e2292547980708dc3b5fdfb60\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\75e6241e2292547980708dc3b5fdfb60\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\1c70f85dd912cdc71ddf4fb98933abab\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\1c70f85dd912cdc71ddf4fb98933abab\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.9.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\c2fde7f1cba9d6e4038b00a8e4570ef9\transformed\core-1.9.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.9.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\c2fde7f1cba9d6e4038b00a8e4570ef9\transformed\core-1.9.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\bd802dec534999c6f1a92e639186ad99\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\bd802dec534999c6f1a92e639186ad99\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\e761a146cb504bd618b271c4076a24d9\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\e761a146cb504bd618b271c4076a24d9\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\a004b1e251e6fe1380cc3e6ff7cebd05\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\a004b1e251e6fe1380cc3e6ff7cebd05\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0aba81fd8707a97aa585a527ecf53ce7\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0aba81fd8707a97aa585a527ecf53ce7\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\7d19370214ef3ff4bfb9d6b09b892eb4\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\7d19370214ef3ff4bfb9d6b09b892eb4\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\96c452244b11e6e56a56e820dfd449b8\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\96c452244b11e6e56a56e820dfd449b8\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\4ffe61dbb28a102f357161995a17dfdf\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\4ffe61dbb28a102f357161995a17dfdf\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\f3e4a6fc6ffb618b11648dc49a2f1f61\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\f3e4a6fc6ffb618b11648dc49a2f1f61\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\5ee2766d597f3dff437d2ccc10498eaf\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\5ee2766d597f3dff437d2ccc10498eaf\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\d62b430adb8bae11431bd09dc7415e11\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\d62b430adb8bae11431bd09dc7415e11\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\e44dc8fc59ca95dba913a19d7f3cec9f\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\e44dc8fc59ca95dba913a19d7f3cec9f\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0014e4ce0547b4428da8c0aca478cac8\transformed\jetified-annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0014e4ce0547b4428da8c0aca478cac8\transformed\jetified-annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from C:\Users\Ikbal Salah Eddine N\Desktop\Apk 2\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\Ikbal Salah Eddine N\Desktop\Apk 2\app\src\main\AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\1272d5949d6479cdf6535932c07c25ec\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\46ee155ec0bc4dfaffb3e0369c014bee\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\46ee155ec0bc4dfaffb3e0369c014bee\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0aba81fd8707a97aa585a527ecf53ce7\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0aba81fd8707a97aa585a527ecf53ce7\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\7d19370214ef3ff4bfb9d6b09b892eb4\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\7d19370214ef3ff4bfb9d6b09b892eb4\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\1272d5949d6479cdf6535932c07c25ec\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\1272d5949d6479cdf6535932c07c25ec\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\1272d5949d6479cdf6535932c07c25ec\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\1272d5949d6479cdf6535932c07c25ec\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\1272d5949d6479cdf6535932c07c25ec\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\1272d5949d6479cdf6535932c07c25ec\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\1272d5949d6479cdf6535932c07c25ec\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\46ee155ec0bc4dfaffb3e0369c014bee\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\46ee155ec0bc4dfaffb3e0369c014bee\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\46ee155ec0bc4dfaffb3e0369c014bee\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\c2fde7f1cba9d6e4038b00a8e4570ef9\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.9.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\c2fde7f1cba9d6e4038b00a8e4570ef9\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.9.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\c2fde7f1cba9d6e4038b00a8e4570ef9\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+permission#com.example.moyenne.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\c2fde7f1cba9d6e4038b00a8e4570ef9\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.9.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\c2fde7f1cba9d6e4038b00a8e4570ef9\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.9.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\c2fde7f1cba9d6e4038b00a8e4570ef9\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\c2fde7f1cba9d6e4038b00a8e4570ef9\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.9.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\c2fde7f1cba9d6e4038b00a8e4570ef9\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+uses-permission#com.example.moyenne.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\c2fde7f1cba9d6e4038b00a8e4570ef9\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.9.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\c2fde7f1cba9d6e4038b00a8e4570ef9\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0aba81fd8707a97aa585a527ecf53ce7\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0aba81fd8707a97aa585a527ecf53ce7\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0aba81fd8707a97aa585a527ecf53ce7\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0aba81fd8707a97aa585a527ecf53ce7\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0aba81fd8707a97aa585a527ecf53ce7\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0aba81fd8707a97aa585a527ecf53ce7\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0aba81fd8707a97aa585a527ecf53ce7\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0aba81fd8707a97aa585a527ecf53ce7\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0aba81fd8707a97aa585a527ecf53ce7\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0aba81fd8707a97aa585a527ecf53ce7\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0aba81fd8707a97aa585a527ecf53ce7\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0aba81fd8707a97aa585a527ecf53ce7\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0aba81fd8707a97aa585a527ecf53ce7\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0aba81fd8707a97aa585a527ecf53ce7\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0aba81fd8707a97aa585a527ecf53ce7\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0aba81fd8707a97aa585a527ecf53ce7\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0aba81fd8707a97aa585a527ecf53ce7\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0aba81fd8707a97aa585a527ecf53ce7\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0aba81fd8707a97aa585a527ecf53ce7\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0aba81fd8707a97aa585a527ecf53ce7\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Ikbal Salah Eddine N\.gradle\caches\transforms-4\0aba81fd8707a97aa585a527ecf53ce7\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
